@@ -1,0 +1,1 @@
+# et713-20251202-rails-ng-repo
